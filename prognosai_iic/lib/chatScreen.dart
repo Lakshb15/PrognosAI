@@ -17,7 +17,7 @@ class _ChatScreenState extends State<ChatScreen> {
   List<types.Message> _messages = [];
   final _client = GenerativeModel(
       model: 'gemini-1.5-flash-latest',
-      apiKey: 'AIzaSyBblqf3-2jNFmhz1C1dAjxntL6fNVjYIbk');
+      apiKey: 'AIzaSyDtt4YsIiIaGnbBtaSYlMtRc-yUOmXFnRg');
 
   final _user = const types.User(
     id: '1',
@@ -76,7 +76,7 @@ class _ChatScreenState extends State<ChatScreen> {
       _addBotMessage(response);
     } catch (e) {
       setState(() {
-        print("Error: $e"); // Log the error message
+        print("Error: $e");
 
         _messages.removeAt(0);
       });

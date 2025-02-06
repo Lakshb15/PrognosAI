@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "30404461655",
-    "project_id": "prognos-new",
-    "storage_bucket": "prognos-new.firebasestorage.app"
+    "project_number": "640022402087",
+    "project_id": "prog-4f432",
+    "storage_bucket": "prog-4f432.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:30404461655:android:56b277f1872d3100284f12",
+        "mobilesdk_app_id": "1:640022402087:android:7c36e414aa59b62b5d2a02",
         "android_client_info": {
           "package_name": "com.example.prognosai_iic"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDuh6aquhpksnCTb7z2lSH0BmkUMCPZ1-o"
+          "current_key": "AIzaSyAjEq_AR_SXauPrZcGCgAsadqz8pXdADZg"
         }
       ],
       "services": {
